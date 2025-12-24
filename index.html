@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chik & Sac -  </title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+body{margin:0;font-family:'Cairo',sans-serif;background:#f6f0f2;color:#333;}
+header{background:linear-gradient(90deg,#7a2c4a,#d36c9b);color:#fff;padding:18px;text-align:center;font-size:22px;font-weight:bold;}
+.slider{position:relative;width:100%;height:360px;overflow:hidden;margin-bottom:20px;}
+.slide{position:absolute;width:100%;height:100%;opacity:0;transition:opacity 1s ease;}
+.slide.active{opacity:1;}
+.slide img{width:100%;height:100%;object-fit:contain;}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);color:#fff;border:none;width:42px;height:42px;border-radius:50%;cursor:pointer;z-index:10;}
+.arrow.left{right:10px;}
+.arrow.right{left:10px;}
+.dots{position:absolute;bottom:12px;width:100%;text-align:center;}
+.dot{width:9px;height:9px;background:#ccc;display:inline-block;border-radius:50%;margin:4px;cursor:pointer;}
+.dot.active{background:#d36c9b;}
+form{background:#fff;margin:15px;padding:25px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,.1);}
+label{display:block;margin-top:15px;margin-bottom:6px;font-weight:bold;font-size:16px;}
+input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;font-size:15px;}
+button{margin-top:20px;width:100%;padding:14px;background:#d36c4a;color:#fff;border:none;border-radius:12px;font-size:18px;cursor:pointer;}
+button:hover{background:#b65582;}
+#totalPrice{margin-top:20px;font-size:18px;font-weight:bold;color:#d36c4a;}
+footer{margin-top:30px;padding:20px;background:#7a2c4a;color:#fff;text-align:center;}
+</style>
+</head>
+<body>
+
+<header>Chik & Sac   </header>
+
+<!-- SLIDER -->
+<div class="slider">
+<button class="arrow left" onclick="prevSlide()"></button>
+<button class="arrow right" onclick="nextSlide()"></button>
+<div class="slide active"><img src="slide1.jpg" alt="Celine"></div>
+<div class="slide"><img src="slide2.jpg" alt="Dior"></div>
+<div class="slide"><img src="slide3.jpg" alt="Prada"></div>
+<div class="slide"><img src="slide4.jpg" alt="Dior"></div>
+<div class="slide"><img src="slide5.jpg" alt="Prada"></div>
+<div class="slide"><img src="slide6.jpg" alt="Dior"></div>
+<div class="slide"><img src="slide7.jpg" alt="Shole"></div>
+<div class="dots"></div>
+</div>
+
+<!-- FORM -->
+<form>
+<label for="firstName"></label>
+<input type="text" id="firstName" name="firstName" required>
+
+<label for="lastName"></label>
+<input type="text" id="lastName" name="lastName" required>
+
+<label for="phone"> </label>
+<input type="text" id="phone" name="phone" required>
+
+<label for="state"> </label>
+<select id="state" name="state" required>
+<option value="" disabled selected> </option>
+<option value="900">Adrar</option>
+<option value="450">Chlef</option>
+<option value="550">Laghouat</option>
+<option value="450">Oum El Bouaghi</option>
+<option value="450">Batna</option>
+<option value="450">Bejaia</option>
+<option value="550">Biskra</option>
+<option value="650">Bechar</option>
+<option value="450">Blida</option>
+<option value="450">Bouira</option>
+<option value="1050">Tamanrasset</option>
+<option value="450">Tebessa</option>
+<option value="500">Tlemcen</option>
+<option value="450">Tiaret</option>
+<option value="450">Tizi Ouzou</option>
+<option value="400">Alger</option>
+<option value="550">Djelfa</option>
+<option value="450">Jijel</option>
+<option value="300">Sétif</option>
+<option value="550">Saida</option>
+<option value="450">Skikda</option>
+<option value="450">Sidi Bel Abbes</option>
+<option value="450">Annaba</option>
+<option value="450">Guelma</option>
+<option value="450">Constantine</option>
+<option value="450">Medea</option>
+<option value="450">Mostaganem</option>
+<option value="500">M’Sila</option>
+<option value="450">Mascara</option>
+<option value="600">Ouargla</option>
+<option value="450">Oran</option>
+<option value="450">Bordj Bou Arreridj</option>
+<option value="450">Boumerdes</option>
+<option value="450">El Tarf</option>
+<option value="450">Tissemsilt</option>
+<option value="600">El Oued</option>
+<option value="450">Khenchela</option>
+<option value="450">Souk Ahras</option>
+<option value="450">Tipaza</option>
+<option value="450">Mila</option>
+<option value="600">Ain Defla</option>
+<option value="450">Naama</option>
+<option value="550">Ain Temouchent</option>
+<option value="450">Ghardaia</option>
+<option value="450">Relizane</option>
+<option value="550">Ouled Djellal</option>
+<option value="850">Béni Abbès</option>
+<option value="600">Touggourt</option>
+</select>
+
+<label for="city"></label>
+<input type="text" id="city" name="city" required>
+
+<label for="color"></label>
+<input type="text" id="color" name="color">
+
+<label for="note"></label>
+<textarea id="note" name="note"></textarea>
+
+<!--   -->
+<div id="totalPrice"> : 0 </div>
+
+<button type="submit"> </button>
+</form>
+
+<footer>
+ 0796024565<br>
+© Chik & Sac
+</footer>
+
+<script>
+/* SLIDER */
+let slides=document.querySelectorAll('.slide');
+let dotsContainer=document.querySelector('.dots');
+let index=0;
+
+slides.forEach((_,i)=>{
+let d=document.createElement('span');
+d.className='dot'+(i===0?' active':'');
+d.onclick=()=>showSlide(i);
+dotsContainer.appendChild(d);
+});
+
+let dots=document.querySelectorAll('.dot');
+
+function showSlide(i){
+slides[index].classList.remove('active');
+dots[index].classList.remove('active');
+index=i;
+slides[index].classList.add('active');
+dots[index].classList.add('active');
+}
+
+function nextSlide(){showSlide((index+1)%slides.length)}
+function prevSlide(){showSlide((index-1+slides.length)%slides.length)}
+setInterval(nextSlide,4000);
+
+/*       */
+const stateSelect = document.getElementById('state');
+const totalPrice = document.getElementById('totalPrice');
+stateSelect.addEventListener('change',()=>{
+  const price = stateSelect.value;
+  totalPrice.textContent = ' : '+price+' ';
+});
+</script>
+
+</body>
+</html>
